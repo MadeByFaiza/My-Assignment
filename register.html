@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<head>
+    <title>Student Learning Hub</title>
+</head>
+<body>
+<nav>
+ <a href="./index.html">Home</a> <br>
+ <a href="./courses.html">Courses</a> <br>
+ <a href="./register.html">Register</a> <br>   
+ <a href="./contact.html">Contact</a> <br>
+</nav>
+<h2>Student Registration Form</h2>
+<h3>Personal Information</h3>
+<form action="page.php">
+    Full Name: <input type="text" placeholder="Enter your name" required><br><br>
+   Father Name: <input type="text" placeholder="Enter your father name"required><br><br>
+   Cast: <input type="text" placeholder="Enter your cast" required><br><br>
+   CNIC:<input type="text" placeholder="Enter your cnic" required><br><br> 
+   Email Address: <input type="email" placeholder="example@gmail.com" required><br><br>
+   Phone Number: <input type="Tel" placeholder="Enter your phone number" required><br><br>
+    Password: <input type="password" placeholder="Create a password" required><br><br>
+    Your Date of Birth: <input type="Date" required><br><br>
+    Choose Your District: <select value="city" required>
+<option value="">Select</option>
+<option value="hyderabad">Hyderabad</option>
+<option value="jamshoro">Jamshoro</option>
+<option value="karachi">Karachi</option>
+    </select><br><br>
+    Gender:<br>
+    
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">Female</label><br>
+        <input type="radio" id="male" name="gender" value="male">
+        <label for="male">Male</label><br>
+        <input type="radio" id="other" name="gender" value="other">
+        <label for="other">Other</label><br>
+    
+    <h3>Course Selection</h3>
+    Select Course:<select value="course" required>
+        <option value="">Select</option>
+        <option value="cloud computing">Cloud Computing</option>
+        <option value="web development">Web Development</option>
+        <option value="Python Developer">Python Developer</option>
+        <option value="graphic design">Graphic Design</option>
+        <option value="Java developer">Java Develeper</option>
+    </select> <br><br>
+    Skills:<br>
+    <input type="checkbox"> Basic Computer Knowledge<br>
+    <input type="checkbox"> Graphic Design<br>
+    <input type="checkbox"> Programming<br><br>
+<input type="Submit">
+</form>
+
+</body>
+</html>
